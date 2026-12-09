@@ -1,1 +1,0 @@
-# Socioeconomic-and-Demographic-Predictors-of-the-2020-U.S.-Election
